@@ -1,0 +1,53 @@
+/* Standalone styles for hosted store legal pages. */
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #e8f4fa;
+  color: #1a2e28;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+}
+.wrap {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin: 1.5rem auto;
+  padding: 0 1rem 2rem;
+}
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.1rem 1.2rem 1.4rem;
+  border: 1px solid #cfe4ef;
+}
+h1 { font-size: 1.35rem; margin: 0 0 0.6rem; }
+h2 { font-size: 1.05rem; margin-top: 1.5rem; color: #075f84; }
+ul { padding-left: 1.2rem; }
+a, a.inline { color: #3b6b5e; font-weight: 700; }
+.note { margin-top: 1.5rem; font-size: 0.9rem; opacity: 0.85; }
+.lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 14px;
+}
+.lang-btn {
+  appearance: none;
+  border: 1px solid #b7d4e4;
+  background: #fff;
+  color: #075f84;
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 999px;
+  min-height: 36px;
+  cursor: pointer;
+}
+.lang-btn.is-on {
+  background: #075f84;
+  color: #fff;
+  border-color: #075f84;
+}
+html[dir="rtl"] .wrap { text-align: right; }
+html[dir="rtl"] ul { padding-left: 0; padding-right: 1.2rem; }
